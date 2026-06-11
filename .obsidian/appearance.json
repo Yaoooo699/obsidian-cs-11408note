@@ -1,0 +1,17 @@
+{
+  "cssTheme": "AnuPpuccin",
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "dark-code",
+    "1",
+    "代码块样式",
+    "code-style",
+    "siyuan-code-block"
+  ],
+  "accentColor": "#eea0a0",
+  "showViewHeader": true,
+  "showRibbon": false,
+  "nativeMenus": false,
+  "theme": "obsidian",
+  "monospaceFontFamily": "Calibri"
+}

@@ -1,0 +1,10 @@
+{
+  "attachmentFolderPath": "附件",
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "附件/未整理附件",
+  "promptDelete": false,
+  "autoConvertHtml": false,
+  "showLineNumber": true,
+  "showInlineTitle": true
+}

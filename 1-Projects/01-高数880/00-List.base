@@ -1,0 +1,19 @@
+views:
+  - type: table
+    name: 表格
+    filters:
+      and:
+        - file.path.startsWith("1-Projects/01-高数880")
+    order:
+      - file.name
+      - tags
+      - source
+      - chapter
+      - date
+    sort:
+      - property: date
+        direction: ASC
+      - property: source
+        direction: DESC
+    columnSize:
+      note.source: 76

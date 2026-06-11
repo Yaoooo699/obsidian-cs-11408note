@@ -1,0 +1,11 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "chapter": "text",
+    "source": "text",
+    "date": "text",
+    "statue": "text"
+  }
+}
